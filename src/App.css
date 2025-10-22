@@ -1,0 +1,81 @@
+/* LOGIN  */
+.login-card {
+  margin: 40px auto;
+  background-color: #fff;
+  border-radius: 15px;
+  width: 100%;
+  max-width: 400px;
+}
+
+.login-icon {
+  font-size: 3rem;
+  color: #ff7b00;
+}
+
+/* DASHBOARD */
+.dashboard-bg {
+  background-color: #f8f9fa;
+  min-height: 100vh;
+}
+
+.table-warning th {
+  background-color: #ffb84d !important;
+  color: #fff !important;
+}
+
+button.btn-warning {
+  background-color: #ff9500 !important;
+  border: none !important;
+}
+
+button.btn-warning:hover {
+  background-color: #e68400 !important;
+}
+
+/* MENU */
+.navbar {
+  background-color: #1f1f1f !important;
+}
+
+.nav-link {
+  color: #fff !important;
+  font-weight: 500;
+  margin-right: 10px;
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: #ffb84d !important;
+}
+
+.btn-outline-light:hover {
+  background-color: #ff9500 !important;
+  border-color: #ff9500 !important;
+}
+
+/* INICIO  */
+.inicio-bg {
+  background: linear-gradient(135deg, #ffb84d, #ff8c00);
+  min-height: 100vh;
+}
+
+.min-vh-75 {
+  min-height: 75vh;
+}
+
+h1 span {
+  color: #ffd480;
+}
+
+.card img {
+  height: 230px;
+  object-fit: cover;
+}
+
+.card-title {
+  color: #333;
+}
+
+.card-text {
+  color: #666;
+}

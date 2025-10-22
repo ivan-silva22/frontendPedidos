@@ -1,0 +1,21 @@
+{
+  "usuarios": [
+    {
+      "id": "0e5a",
+      "nombre_apellido": "ivan silva",
+      "email": "silvaivan280@gmail.com",
+      "usuario": "ivan_sil18",
+      "password": "Ivansilva18@",
+      "rol": "admin"
+    }
+  ],
+  "productos": [
+    {
+      "id": 1,
+      "nombreProducto": "Producto 1",
+      "imagenProducto": "https://images.pexels.com/photos/11230247/pexels-photo-11230247.jpeg",
+      "categoriaProducto": "Categoría del producto 1",
+      "precioProducto": 100
+    }
+  ]
+}
